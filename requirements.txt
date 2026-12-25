@@ -1,0 +1,9 @@
+# Versions used for every number in the manuscript (Python 3.13). Neural results depend on the floating-point
+# environment; with other versions the NumPy models reproduce the reported values within seed-to-seed variation.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+pyarrow>=20          # pandas pickle reading
+xgboost==3.5.0       # boosted-tree baselines (numpy_impl/baselines_families.py)
+torch>=2.1           # UNIVERSE benchmark (numpy_impl/universe_substitution.py) and the PyTorch implementation (models.py, run_all.py)

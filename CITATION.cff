@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "CAFT: Contact-Aware Fusion Transformer for robust cognitive fatigue monitoring (code and result files)"
+type: software
+authors:
+  - family-names: Ahmad
+    given-names: Sadaf
+    affiliation: "Manar Al Janoub College, Jazan, Saudi Arabia"
+    email: sadafahmad23@gmail.com
+repository-code: "https://github.com/sadafahmad-RS/CAFT"
+version: 1.1.0
+date-released: 2026-12-22

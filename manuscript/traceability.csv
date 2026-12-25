@@ -1,0 +1,312 @@
+template,expression,value,source
+main_text.gen.md,"A('f2_caft_qa','clean')",0.731,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"A('f2_rf_perf','clean')",0.726,final/corrected_config.json :: models / f2_rf_perf / clean / auc
+main_text.gen.md,A('f2_caft_qa'),0.717,final/corrected_config.json :: models / f2_caft_qa / D1 / auc
+main_text.gen.md,A('f2_caft'),0.696,final/corrected_config.json :: models / f2_caft / D1 / auc
+main_text.gen.md,Cs('f2_caft'),+0.020; 95% CI 0.008 to 0.035,final/corrected_config.json :: contrasts / caft - f2_caft / D1
+main_text.gen.md,"HP('confirmatory_main',0)",< 0.001,final/corrected_config.json :: confirmatory_main / 0 / p_holm
+main_text.gen.md,Cd('f2_concat_qa'),+0.026,final/corrected_config.json :: contrasts / caft - f2_concat_qa / D1 / delta
+main_text.gen.md,"ST('f2_caft_qa','lead1','roc_auc')",0.725,final/corrected_config.json :: stream / f2_caft_qa / lead1 / roc_auc
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','lead1','pr_auc')/get('E','stream','f2_caft_qa','lead1','calibrated','prevalence'),nd=1)",3.7,final/corrected_config.json :: stream / f2_caft_qa / lead1 / pr_auc; final/corrected_config.json :: stream / f2_caft_qa / lead1 / calibrated / prevalence
+main_text.gen.md,"f3(100*get('E','stream','f2_caft_qa','alerts','event_sensitivity'),nd=0)",13,final/corrected_config.json :: stream / f2_caft_qa / alerts / event_sensitivity
+main_text.gen.md,"A('f2_caft_qa','clean')",0.731,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,A('f2_caft_qa'),0.717,final/corrected_config.json :: models / f2_caft_qa / D1 / auc
+main_text.gen.md,"f3(100*get('D','D2','descriptive','invalid_frame_share'),nd=1)",16.4,final/fixed_bank.json :: D2 / descriptive / invalid_frame_share
+main_text.gen.md,"f3(get('D','D2','descriptive','rho_share_time'),nd=2)",−0.09,final/fixed_bank.json :: D2 / descriptive / rho_share_time
+main_text.gen.md,"f3(get('D','D2','descriptive','rho_frames_time'),nd=2)",0.84,final/fixed_bank.json :: D2 / descriptive / rho_frames_time
+main_text.gen.md,"ST('f2_caft_qa','lead1','n_windows')","6,202",final/corrected_config.json :: stream / f2_caft_qa / lead1 / n_windows
+main_text.gen.md,"ST('f2_caft_qa','lead2','n_windows')","6,125",final/corrected_config.json :: stream / f2_caft_qa / lead2 / n_windows
+main_text.gen.md,"ST('f2_caft_qa','lead3','n_windows')","6,048",final/corrected_config.json :: stream / f2_caft_qa / lead3 / n_windows
+main_text.gen.md,"A('f2_caft_qa','clean')",0.731,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"ACI('f2_caft_qa','clean')",0.662 to 0.802,final/corrected_config.json :: models / f2_caft_qa / clean / ci
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.707,True)",+0.024,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"CFV('twenty_seeds','auc','f2_caft_qa','clean')",0.722,final/corrected_families.json :: twenty_seeds / auc / f2_caft_qa / clean
+main_text.gen.md,"A('f2_rf_perf','clean')",0.726,final/corrected_config.json :: models / f2_rf_perf / clean / auc
+main_text.gen.md,"C('f2_rf_perf','clean')",+0.005 (−0.056 to 0.067),final/corrected_config.json :: contrasts / caft - f2_rf_perf / clean
+main_text.gen.md,"A('f2_rf_all','clean')",0.724,final/corrected_config.json :: models / f2_rf_all / clean / auc
+main_text.gen.md,"Cs('f2_rf_all','clean')",+0.007; 95% CI −0.041 to 0.068,final/corrected_config.json :: contrasts / caft - f2_rf_all / clean
+main_text.gen.md,"A('f2_lr_facial','clean')",0.616,final/corrected_config.json :: models / f2_lr_facial / clean / auc
+main_text.gen.md,"f3(get('D','D2','facial_lr','valid_share_only'))",0.410,final/fixed_bank.json :: D2 / facial_lr / valid_share_only
+main_text.gen.md,"f3(get('D','D2','facial_lr','frame_count_only'))",0.676,final/fixed_bank.json :: D2 / facial_lr / frame_count_only
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.505,True)",+0.226,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.602,True)",+0.129,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.61,True)",+0.121,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.611,True)",+0.120,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.622,True)",+0.109,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.659,True)",+0.072,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"f3(get('E','models','f2_caft_qa','clean','auc')-0.707,True)",+0.024,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"A('f2_caft_qa','clean')",0.731,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"ACI('f2_caft_qa','clean')",0.662 to 0.802,final/corrected_config.json :: models / f2_caft_qa / clean / ci
+main_text.gen.md,A('f2_caft_qa'),0.717,final/corrected_config.json :: models / f2_caft_qa / D1 / auc
+main_text.gen.md,A('f2_caft'),0.696,final/corrected_config.json :: models / f2_caft / D1 / auc
+main_text.gen.md,Cd('f2_caft'),+0.020,final/corrected_config.json :: contrasts / caft - f2_caft / D1 / delta
+main_text.gen.md,Ci('f2_caft'),0.008 to 0.035,final/corrected_config.json :: contrasts / caft - f2_caft / D1 / ci
+main_text.gen.md,"HP('confirmatory_main',0)",< 0.001,final/corrected_config.json :: confirmatory_main / 0 / p_holm
+main_text.gen.md,Cd('f2_concat_qa'),+0.026,final/corrected_config.json :: contrasts / caft - f2_concat_qa / D1 / delta
+main_text.gen.md,Ci('f2_concat_qa'),0.010 to 0.049,final/corrected_config.json :: contrasts / caft - f2_concat_qa / D1 / ci
+main_text.gen.md,"HP('confirmatory_main',1)",= 0.001,final/corrected_config.json :: confirmatory_main / 1 / p_holm
+main_text.gen.md,Cd('f2_blind_qa'),−0.001,final/corrected_config.json :: contrasts / caft - f2_blind_qa / D1 / delta
+main_text.gen.md,Ci('f2_blind_qa'),−0.018 to 0.014,final/corrected_config.json :: contrasts / caft - f2_blind_qa / D1 / ci
+main_text.gen.md,"HP('confirmatory_main',2)",= 0.587,final/corrected_config.json :: confirmatory_main / 2 / p_holm
+main_text.gen.md,SENSP('f2_caft_qa'),49%,final/corrected_config.json :: sensitivity_at_80_specificity / point / f2_caft_qa
+main_text.gen.md,SENSP('f2_caft'),45%,final/corrected_config.json :: sensitivity_at_80_specificity / point / f2_caft
+main_text.gen.md,SENSDP(),4 percentage points (95% CI 1 to 8),final/corrected_config.json :: sensitivity_at_80_specificity / caft_minus_standard
+main_text.gen.md,"Cs('f2_caft','D2')",+0.025; 95% CI 0.016 to 0.038,final/corrected_config.json :: contrasts / caft - f2_caft / D2
+main_text.gen.md,"Cs('f2_caft','clean')",+0.022; 95% CI 0.006 to 0.039,final/corrected_config.json :: contrasts / caft - f2_caft / clean
+main_text.gen.md,"A('f2_lr_facial','clean')",0.616,final/corrected_config.json :: models / f2_lr_facial / clean / auc
+main_text.gen.md,"A('f2_lr_facial','D1_facial')",0.555,final/corrected_config.json :: models / f2_lr_facial / D1_facial / auc
+main_text.gen.md,"A('f2_rf_facial','clean')",0.636,final/corrected_config.json :: models / f2_rf_facial / clean / auc
+main_text.gen.md,"A('f2_rf_facial','D1_facial')",0.554,final/corrected_config.json :: models / f2_rf_facial / D1_facial / auc
+main_text.gen.md,"A('f2_caft_qa','D1_facial')",0.702,final/corrected_config.json :: models / f2_caft_qa / D1_facial / auc
+main_text.gen.md,C('f2_rf_eeg+facial'),+0.159 (0.108 to 0.227),final/corrected_config.json :: contrasts / caft - f2_rf_eeg+facial / D1
+main_text.gen.md,C('f2_rf_perf'),−0.010 (−0.063 to 0.051),final/corrected_config.json :: contrasts / caft - f2_rf_perf / D1
+main_text.gen.md,C('f2_rf_all'),+0.002 (−0.052 to 0.066),final/corrected_config.json :: contrasts / caft - f2_rf_all / D1
+main_text.gen.md,"A('f2_caft_qa','D1_eeg')",0.731,final/corrected_config.json :: models / f2_caft_qa / D1_eeg / auc
+main_text.gen.md,"A('f2_caft','D1_eeg')",0.714,final/corrected_config.json :: models / f2_caft / D1_eeg / auc
+main_text.gen.md,"A('f2_caft_qa','D1_facial')",0.702,final/corrected_config.json :: models / f2_caft_qa / D1_facial / auc
+main_text.gen.md,"A('f2_caft','D1_facial')",0.678,final/corrected_config.json :: models / f2_caft / D1_facial / auc
+main_text.gen.md,A('f2_rf_all_qa'),0.719,final/corrected_config.json :: models / f2_rf_all_qa / D1 / auc
+main_text.gen.md,"A('f2_caft_qa','clean')",0.731,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"A('f2_caft_qa','D1')",0.717,final/corrected_config.json :: models / f2_caft_qa / D1 / auc
+main_text.gen.md,"A('f2_caft_qa','D1_eeg')",0.731,final/corrected_config.json :: models / f2_caft_qa / D1_eeg / auc
+main_text.gen.md,"A('f2_caft_qa','D1_facial')",0.702,final/corrected_config.json :: models / f2_caft_qa / D1_facial / auc
+main_text.gen.md,"A('f2_caft_qa','D2')",0.707,final/corrected_config.json :: models / f2_caft_qa / D2 / auc
+main_text.gen.md,"A('f2_blind_qa','clean')",0.731,final/corrected_config.json :: models / f2_blind_qa / clean / auc
+main_text.gen.md,"A('f2_blind_qa','D1')",0.718,final/corrected_config.json :: models / f2_blind_qa / D1 / auc
+main_text.gen.md,"A('f2_blind_qa','D1_eeg')",0.728,final/corrected_config.json :: models / f2_blind_qa / D1_eeg / auc
+main_text.gen.md,"A('f2_blind_qa','D1_facial')",0.708,final/corrected_config.json :: models / f2_blind_qa / D1_facial / auc
+main_text.gen.md,"A('f2_blind_qa','D2')",0.707,final/corrected_config.json :: models / f2_blind_qa / D2 / auc
+main_text.gen.md,C('f2_blind_qa'),−0.001 (−0.018 to 0.014),final/corrected_config.json :: contrasts / caft - f2_blind_qa / D1
+main_text.gen.md,"HPv('confirmatory_main',2)",0.587,final/corrected_config.json :: confirmatory_main / 2 / p_holm
+main_text.gen.md,"A('f2_concat_qa','clean')",0.704,final/corrected_config.json :: models / f2_concat_qa / clean / auc
+main_text.gen.md,"A('f2_concat_qa','D1')",0.691,final/corrected_config.json :: models / f2_concat_qa / D1 / auc
+main_text.gen.md,"A('f2_concat_qa','D1_eeg')",0.707,final/corrected_config.json :: models / f2_concat_qa / D1_eeg / auc
+main_text.gen.md,"A('f2_concat_qa','D1_facial')",0.675,final/corrected_config.json :: models / f2_concat_qa / D1_facial / auc
+main_text.gen.md,"A('f2_concat_qa','D2')",0.677,final/corrected_config.json :: models / f2_concat_qa / D2 / auc
+main_text.gen.md,C('f2_concat_qa'),+0.026 (0.010 to 0.049),final/corrected_config.json :: contrasts / caft - f2_concat_qa / D1
+main_text.gen.md,"HPv('confirmatory_main',1)",0.001,final/corrected_config.json :: confirmatory_main / 1 / p_holm
+main_text.gen.md,"A('f2_caft','clean')",0.709,final/corrected_config.json :: models / f2_caft / clean / auc
+main_text.gen.md,"A('f2_caft','D1')",0.696,final/corrected_config.json :: models / f2_caft / D1 / auc
+main_text.gen.md,"A('f2_caft','D1_eeg')",0.714,final/corrected_config.json :: models / f2_caft / D1_eeg / auc
+main_text.gen.md,"A('f2_caft','D1_facial')",0.678,final/corrected_config.json :: models / f2_caft / D1_facial / auc
+main_text.gen.md,"A('f2_caft','D2')",0.682,final/corrected_config.json :: models / f2_caft / D2 / auc
+main_text.gen.md,C('f2_caft'),+0.020 (0.008 to 0.035),final/corrected_config.json :: contrasts / caft - f2_caft / D1
+main_text.gen.md,"HPv('confirmatory_main',0)",<0.001,final/corrected_config.json :: confirmatory_main / 0 / p_holm
+main_text.gen.md,"A('f2_concat','clean')",0.687,final/corrected_config.json :: models / f2_concat / clean / auc
+main_text.gen.md,"A('f2_concat','D1')",0.675,final/corrected_config.json :: models / f2_concat / D1 / auc
+main_text.gen.md,"A('f2_concat','D1_eeg')",0.696,final/corrected_config.json :: models / f2_concat / D1_eeg / auc
+main_text.gen.md,"A('f2_concat','D1_facial')",0.655,final/corrected_config.json :: models / f2_concat / D1_facial / auc
+main_text.gen.md,"A('f2_concat','D2')",0.659,final/corrected_config.json :: models / f2_concat / D2 / auc
+main_text.gen.md,C('f2_concat'),+0.041 (0.020 to 0.072),final/corrected_config.json :: contrasts / caft - f2_concat / D1
+main_text.gen.md,"A('f2_rf_perf','clean')",0.726,final/corrected_config.json :: models / f2_rf_perf / clean / auc
+main_text.gen.md,"A('f2_rf_perf','D1')",0.726,final/corrected_config.json :: models / f2_rf_perf / D1 / auc
+main_text.gen.md,"A('f2_rf_perf','D1_eeg')",0.726,final/corrected_config.json :: models / f2_rf_perf / D1_eeg / auc
+main_text.gen.md,"A('f2_rf_perf','D1_facial')",0.726,final/corrected_config.json :: models / f2_rf_perf / D1_facial / auc
+main_text.gen.md,"A('f2_rf_perf','D2')",0.726,final/corrected_config.json :: models / f2_rf_perf / D2 / auc
+main_text.gen.md,C('f2_rf_perf'),−0.010 (−0.063 to 0.051),final/corrected_config.json :: contrasts / caft - f2_rf_perf / D1
+main_text.gen.md,"A('f2_rf_all_qa','clean')",0.716,final/corrected_config.json :: models / f2_rf_all_qa / clean / auc
+main_text.gen.md,"A('f2_rf_all_qa','D1')",0.719,final/corrected_config.json :: models / f2_rf_all_qa / D1 / auc
+main_text.gen.md,"A('f2_rf_all_qa','D1_eeg')",0.729,final/corrected_config.json :: models / f2_rf_all_qa / D1_eeg / auc
+main_text.gen.md,"A('f2_rf_all_qa','D1_facial')",0.708,final/corrected_config.json :: models / f2_rf_all_qa / D1_facial / auc
+main_text.gen.md,"A('f2_rf_all_qa','D2')",0.713,final/corrected_config.json :: models / f2_rf_all_qa / D2 / auc
+main_text.gen.md,C('f2_rf_all_qa'),−0.002 (−0.053 to 0.058),final/corrected_config.json :: contrasts / caft - f2_rf_all_qa / D1
+main_text.gen.md,"A('f2_rf_all','clean')",0.724,final/corrected_config.json :: models / f2_rf_all / clean / auc
+main_text.gen.md,"A('f2_rf_all','D1')",0.715,final/corrected_config.json :: models / f2_rf_all / D1 / auc
+main_text.gen.md,"A('f2_rf_all','D1_eeg')",0.720,final/corrected_config.json :: models / f2_rf_all / D1_eeg / auc
+main_text.gen.md,"A('f2_rf_all','D1_facial')",0.710,final/corrected_config.json :: models / f2_rf_all / D1_facial / auc
+main_text.gen.md,"A('f2_rf_all','D2')",0.707,final/corrected_config.json :: models / f2_rf_all / D2 / auc
+main_text.gen.md,C('f2_rf_all'),+0.002 (−0.052 to 0.066),final/corrected_config.json :: contrasts / caft - f2_rf_all / D1
+main_text.gen.md,"A('f2_lr_all','clean')",0.580,final/corrected_config.json :: models / f2_lr_all / clean / auc
+main_text.gen.md,"A('f2_lr_all','D1')",0.589,final/corrected_config.json :: models / f2_lr_all / D1 / auc
+main_text.gen.md,"A('f2_lr_all','D1_eeg')",0.607,final/corrected_config.json :: models / f2_lr_all / D1_eeg / auc
+main_text.gen.md,"A('f2_lr_all','D1_facial')",0.571,final/corrected_config.json :: models / f2_lr_all / D1_facial / auc
+main_text.gen.md,"A('f2_lr_all','D2')",0.555,final/corrected_config.json :: models / f2_lr_all / D2 / auc
+main_text.gen.md,C('f2_lr_all'),+0.127 (0.077 to 0.184),final/corrected_config.json :: contrasts / caft - f2_lr_all / D1
+main_text.gen.md,"A('f2_rf_facial','clean')",0.636,final/corrected_config.json :: models / f2_rf_facial / clean / auc
+main_text.gen.md,"A('f2_rf_facial','D1')",0.595,final/corrected_config.json :: models / f2_rf_facial / D1 / auc
+main_text.gen.md,"A('f2_rf_facial','D1_eeg')",0.636,final/corrected_config.json :: models / f2_rf_facial / D1_eeg / auc
+main_text.gen.md,"A('f2_rf_facial','D1_facial')",0.554,final/corrected_config.json :: models / f2_rf_facial / D1_facial / auc
+main_text.gen.md,"A('f2_rf_facial','D2')",0.585,final/corrected_config.json :: models / f2_rf_facial / D2 / auc
+main_text.gen.md,C('f2_rf_facial'),+0.122 (0.048 to 0.211),final/corrected_config.json :: contrasts / caft - f2_rf_facial / D1
+main_text.gen.md,"A('f2_lr_facial','clean')",0.616,final/corrected_config.json :: models / f2_lr_facial / clean / auc
+main_text.gen.md,"A('f2_lr_facial','D1')",0.586,final/corrected_config.json :: models / f2_lr_facial / D1 / auc
+main_text.gen.md,"A('f2_lr_facial','D1_eeg')",0.616,final/corrected_config.json :: models / f2_lr_facial / D1_eeg / auc
+main_text.gen.md,"A('f2_lr_facial','D1_facial')",0.555,final/corrected_config.json :: models / f2_lr_facial / D1_facial / auc
+main_text.gen.md,"A('f2_lr_facial','D2')",0.571,final/corrected_config.json :: models / f2_lr_facial / D2 / auc
+main_text.gen.md,C('f2_lr_facial'),+0.131 (0.068 to 0.198),final/corrected_config.json :: contrasts / caft - f2_lr_facial / D1
+main_text.gen.md,"A('f2_rf_eeg+facial','clean')",0.586,final/corrected_config.json :: models / f2_rf_eeg+facial / clean / auc
+main_text.gen.md,"A('f2_rf_eeg+facial','D1')",0.558,final/corrected_config.json :: models / f2_rf_eeg+facial / D1 / auc
+main_text.gen.md,"A('f2_rf_eeg+facial','D1_eeg')",0.568,final/corrected_config.json :: models / f2_rf_eeg+facial / D1_eeg / auc
+main_text.gen.md,"A('f2_rf_eeg+facial','D1_facial')",0.547,final/corrected_config.json :: models / f2_rf_eeg+facial / D1_facial / auc
+main_text.gen.md,"A('f2_rf_eeg+facial','D2')",0.538,final/corrected_config.json :: models / f2_rf_eeg+facial / D2 / auc
+main_text.gen.md,C('f2_rf_eeg+facial'),+0.159 (0.108 to 0.227),final/corrected_config.json :: contrasts / caft - f2_rf_eeg+facial / D1
+main_text.gen.md,Cd('f2_caft_drop'),+0.001,final/corrected_config.json :: contrasts / caft - f2_caft_drop / D1 / delta
+main_text.gen.md,Cd('f2_caft_real'),−0.003,final/corrected_config.json :: contrasts / caft - f2_caft_real / D1 / delta
+main_text.gen.md,Cs('f2_caft_gauss'),+0.016; 95% CI 0.003 to 0.030,final/corrected_config.json :: contrasts / caft - f2_caft_gauss / D1
+main_text.gen.md,C('f2_don_random'),+0.004 (−0.007 to 0.017),final/corrected_config.json :: contrasts / caft - f2_don_random / D1
+main_text.gen.md,C('f2_don_good'),+0.006 (−0.007 to 0.017),final/corrected_config.json :: contrasts / caft - f2_don_good / D1
+main_text.gen.md,"HP('confirmatory_donor',0)",= 0.350,final/corrected_config.json :: confirmatory_donor / 0 / p_holm
+main_text.gen.md,"Cs('f2_concat_qa','clean')",+0.028; 95% CI 0.009 to 0.049,final/corrected_config.json :: contrasts / caft - f2_concat_qa / clean
+main_text.gen.md,"CFC('second_seed_set','gain','D1')",+0.028 (0.014 to 0.042),final/corrected_families.json :: second_seed_set / gain / D1
+main_text.gen.md,"CFC('twenty_seeds','gain','D1')",+0.025 (0.013 to 0.038),final/corrected_families.json :: twenty_seeds / gain / D1
+main_text.gen.md,"CFV('twenty_seeds','auc','f2_caft_qa','clean')",0.722,final/corrected_families.json :: twenty_seeds / auc / f2_caft_qa / clean
+main_text.gen.md,"CFV('twenty_seeds','auc','f2_caft_qa','D1')",0.711,final/corrected_families.json :: twenty_seeds / auc / f2_caft_qa / D1
+main_text.gen.md,"DD('D4','contrasts','caft_qa - caft','D1')",+0.028 (0.007 to 0.054),final/fixed_bank.json :: D4 / contrasts / caft_qa - caft / D1
+main_text.gen.md,"DD('D0a','overlapping_controls')",77,final/fixed_bank.json :: D0a / overlapping_controls
+main_text.gen.md,NO('n_windows'),195,final/corrected_config.json :: no_overlap / n_windows
+main_text.gen.md,NOs('gain'),+0.025; 95% CI 0.007 to 0.047,final/corrected_config.json :: no_overlap / gain
+main_text.gen.md,"CFD('families','caft - standard','A')",+0.013,final/corrected_families.json :: families / caft - standard / A / delta
+main_text.gen.md,"CFD('families','caft - standard','H')",+0.025,final/corrected_families.json :: families / caft - standard / H / delta
+main_text.gen.md,"CFD('families','caft - rf_perf','T')",+0.083,final/corrected_families.json :: families / caft - rf_perf / T / delta
+main_text.gen.md,"rng(get('CF','families','caft - rf_perf','T','ci'))",0.027 to 0.138,final/corrected_families.json :: families / caft - rf_perf / T / ci
+main_text.gen.md,"CFV('families','auc','caft','T')",0.642,final/corrected_families.json :: families / auc / caft / T
+main_text.gen.md,"CFV('families','auc','caft_qa','T')",0.648,final/corrected_families.json :: families / auc / caft_qa / T
+main_text.gen.md,"CFC('families','caft - standard','T',pre=True)",+0.006; 95% CI −0.005 to 0.023,final/corrected_families.json :: families / caft - standard / T
+main_text.gen.md,A('f2_caft_drop'),0.716,final/corrected_config.json :: models / f2_caft_drop / D1 / auc
+main_text.gen.md,C('f2_caft_drop'),+0.001 (−0.009 to 0.011),final/corrected_config.json :: contrasts / caft - f2_caft_drop / D1
+main_text.gen.md,A('f2_caft_real'),0.720,final/corrected_config.json :: models / f2_caft_real / D1 / auc
+main_text.gen.md,C('f2_caft_real'),−0.003 (−0.013 to 0.007),final/corrected_config.json :: contrasts / caft - f2_caft_real / D1
+main_text.gen.md,A('f2_caft_gauss'),0.701,final/corrected_config.json :: models / f2_caft_gauss / D1 / auc
+main_text.gen.md,C('f2_caft_gauss'),+0.016 (0.003 to 0.030),final/corrected_config.json :: contrasts / caft - f2_caft_gauss / D1
+main_text.gen.md,A('f2_caft'),0.696,final/corrected_config.json :: models / f2_caft / D1 / auc
+main_text.gen.md,C('f2_caft'),+0.020 (0.008 to 0.035),final/corrected_config.json :: contrasts / caft - f2_caft / D1
+main_text.gen.md,"HPv('confirmatory_main',0)",<0.001,final/corrected_config.json :: confirmatory_main / 0 / p_holm
+main_text.gen.md,A('f2_don_random'),0.712,final/corrected_config.json :: models / f2_don_random / D1 / auc
+main_text.gen.md,C('f2_don_random'),+0.004 (−0.007 to 0.017),final/corrected_config.json :: contrasts / caft - f2_don_random / D1
+main_text.gen.md,"HPv('confirmatory_donor',0)",0.350,final/corrected_config.json :: confirmatory_donor / 0 / p_holm
+main_text.gen.md,A('f2_don_good'),0.711,final/corrected_config.json :: models / f2_don_good / D1 / auc
+main_text.gen.md,C('f2_don_good'),+0.006 (−0.007 to 0.017),final/corrected_config.json :: contrasts / caft - f2_don_good / D1
+main_text.gen.md,"HPv('confirmatory_donor',1)",0.350,final/corrected_config.json :: confirmatory_donor / 1 / p_holm
+main_text.gen.md,A('f2_blind_qa'),0.718,final/corrected_config.json :: models / f2_blind_qa / D1 / auc
+main_text.gen.md,C('f2_blind_qa'),−0.001 (−0.018 to 0.014),final/corrected_config.json :: contrasts / caft - f2_blind_qa / D1
+main_text.gen.md,"HPv('confirmatory_main',2)",0.587,final/corrected_config.json :: confirmatory_main / 2 / p_holm
+main_text.gen.md,A('f2_concat_qa'),0.691,final/corrected_config.json :: models / f2_concat_qa / D1 / auc
+main_text.gen.md,C('f2_concat_qa'),+0.026 (0.010 to 0.049),final/corrected_config.json :: contrasts / caft - f2_concat_qa / D1
+main_text.gen.md,"HPv('confirmatory_main',1)",0.001,final/corrected_config.json :: confirmatory_main / 1 / p_holm
+main_text.gen.md,A('f2_concat'),0.675,final/corrected_config.json :: models / f2_concat / D1 / auc
+main_text.gen.md,C('f2_concat'),+0.041 (0.020 to 0.072),final/corrected_config.json :: contrasts / caft - f2_concat / D1
+main_text.gen.md,"DD('D4','caft','D1','auc')",0.677,final/fixed_bank.json :: D4 / caft / D1 / auc
+main_text.gen.md,"DD('D4','contrasts','caft_qa - caft','D1')",+0.028 (0.007 to 0.054),final/fixed_bank.json :: D4 / contrasts / caft_qa - caft / D1
+main_text.gen.md,NO('n_windows'),195,final/corrected_config.json :: no_overlap / n_windows
+main_text.gen.md,"NO('auc','f2_caft','D1')",0.725,final/corrected_config.json :: no_overlap / auc / f2_caft / D1
+main_text.gen.md,NO('gain'),+0.025 (0.007 to 0.047),final/corrected_config.json :: no_overlap / gain
+main_text.gen.md,"ST('f2_caft_qa','lead1','n_positive')",77,final/corrected_config.json :: stream / f2_caft_qa / lead1 / n_positive
+main_text.gen.md,"ST('f2_caft_qa','lead1','n_windows')","6,202",final/corrected_config.json :: stream / f2_caft_qa / lead1 / n_windows
+main_text.gen.md,"f3(100*get('E','stream','f2_caft_qa','lead1','calibrated','prevalence'),nd=1)",1.2,final/corrected_config.json :: stream / f2_caft_qa / lead1 / calibrated / prevalence
+main_text.gen.md,"ST('f2_caft_qa','lead1','roc_auc')",0.725,final/corrected_config.json :: stream / f2_caft_qa / lead1 / roc_auc
+main_text.gen.md,"ST('f2_caft_qa','lead1','pr_auc')",0.046,final/corrected_config.json :: stream / f2_caft_qa / lead1 / pr_auc
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','lead1','pr_auc')/get('E','stream','f2_caft_qa','lead1','calibrated','prevalence'),nd=1)",3.7,final/corrected_config.json :: stream / f2_caft_qa / lead1 / pr_auc; final/corrected_config.json :: stream / f2_caft_qa / lead1 / calibrated / prevalence
+main_text.gen.md,STD('roc_auc'),+0.026 (−0.029 to 0.065),final/corrected_config.json :: stream / caft - rf_perf / roc_auc
+main_text.gen.md,STD('pr_auc'),+0.007 (−0.009 to 0.028),final/corrected_config.json :: stream / caft - rf_perf / pr_auc
+main_text.gen.md,"SCAL('f2_caft_qa','calibrated','roc_auc')",0.702,final/corrected_config_stream_calibrated.json :: f2_caft_qa / calibrated / roc_auc
+main_text.gen.md,"SCAL('f2_caft_qa','calibrated','pr_auc')",0.040,final/corrected_config_stream_calibrated.json :: f2_caft_qa / calibrated / pr_auc
+main_text.gen.md,"SCAL('f2_rf_perf','calibrated','roc_auc')",0.678,final/corrected_config_stream_calibrated.json :: f2_rf_perf / calibrated / roc_auc
+main_text.gen.md,"SCAL('f2_rf_perf','calibrated','pr_auc')",0.035,final/corrected_config_stream_calibrated.json :: f2_rf_perf / calibrated / pr_auc
+main_text.gen.md,"ST('f2_caft_qa','lead2','roc_auc')",0.662,final/corrected_config.json :: stream / f2_caft_qa / lead2 / roc_auc
+main_text.gen.md,"ST('f2_caft_qa','lead3','roc_auc')",0.579,final/corrected_config.json :: stream / f2_caft_qa / lead3 / roc_auc
+main_text.gen.md,"ST('f2_caft_qa','matched','raw','brier')",0.200,final/corrected_config.json :: stream / f2_caft_qa / matched / raw / brier
+main_text.gen.md,"ST('f2_caft_qa','matched','raw','ece',nd=2)",0.19,final/corrected_config.json :: stream / f2_caft_qa / matched / raw / ece
+main_text.gen.md,"ST('f2_caft_qa','matched','calibrated','brier')",0.163,final/corrected_config.json :: stream / f2_caft_qa / matched / calibrated / brier
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','matched','calibrated','brier_skill'),True)",+0.130,final/corrected_config.json :: stream / f2_caft_qa / matched / calibrated / brier_skill
+main_text.gen.md,"ST('f2_caft_qa','matched','calibrated','ece')",0.015,final/corrected_config.json :: stream / f2_caft_qa / matched / calibrated / ece
+main_text.gen.md,"ST('f2_caft_qa','lead1','calibrated','ece')",0.004,final/corrected_config.json :: stream / f2_caft_qa / lead1 / calibrated / ece
+main_text.gen.md,"SCAL('f2_caft_qa','calibrated','brier_skill',sign=True)",+0.008,final/corrected_config_stream_calibrated.json :: f2_caft_qa / calibrated / brier_skill
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','alerts','alerts_per_100_rounds'),nd=1)",1.5,final/corrected_config.json :: stream / f2_caft_qa / alerts / alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','alerts','false_alerts_per_100_rounds'),nd=1)",1.3,final/corrected_config.json :: stream / f2_caft_qa / alerts / false_alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','alerts','window_specificity'),nd=3)",0.986,final/corrected_config.json :: stream / f2_caft_qa / alerts / window_specificity
+main_text.gen.md,"f3(100*get('E','stream','f2_caft_qa','alerts','event_sensitivity'),nd=0)",13,final/corrected_config.json :: stream / f2_caft_qa / alerts / event_sensitivity
+main_text.gen.md,"f3(get('E','stream','f2_rf_perf','alerts','alerts_per_100_rounds'),nd=1)",3.7,final/corrected_config.json :: stream / f2_rf_perf / alerts / alerts_per_100_rounds
+main_text.gen.md,"f3(100*get('E','stream','f2_rf_perf','alerts','event_sensitivity'),nd=0)",21,final/corrected_config.json :: stream / f2_rf_perf / alerts / event_sensitivity
+main_text.gen.md,"ST('f2_caft_qa','lead1','roc_auc')",0.725,final/corrected_config.json :: stream / f2_caft_qa / lead1 / roc_auc
+main_text.gen.md,"ST('f2_caft','lead1','roc_auc')",0.703,final/corrected_config.json :: stream / f2_caft / lead1 / roc_auc
+main_text.gen.md,"ST('f2_rf_perf','lead1','roc_auc')",0.698,final/corrected_config.json :: stream / f2_rf_perf / lead1 / roc_auc
+main_text.gen.md,"SCAL('f2_caft_qa','calibrated','roc_auc')",0.702,final/corrected_config_stream_calibrated.json :: f2_caft_qa / calibrated / roc_auc
+main_text.gen.md,"SCAL('f2_caft','calibrated','roc_auc')",0.680,final/corrected_config_stream_calibrated.json :: f2_caft / calibrated / roc_auc
+main_text.gen.md,"SCAL('f2_rf_perf','calibrated','roc_auc')",0.678,final/corrected_config_stream_calibrated.json :: f2_rf_perf / calibrated / roc_auc
+main_text.gen.md,"ST('f2_caft_qa','lead1','pr_auc')",0.046,final/corrected_config.json :: stream / f2_caft_qa / lead1 / pr_auc
+main_text.gen.md,"ST('f2_caft','lead1','pr_auc')",0.042,final/corrected_config.json :: stream / f2_caft / lead1 / pr_auc
+main_text.gen.md,"ST('f2_rf_perf','lead1','pr_auc')",0.039,final/corrected_config.json :: stream / f2_rf_perf / lead1 / pr_auc
+main_text.gen.md,"SCAL('f2_caft_qa','calibrated','pr_auc')",0.040,final/corrected_config_stream_calibrated.json :: f2_caft_qa / calibrated / pr_auc
+main_text.gen.md,"SCAL('f2_caft','calibrated','pr_auc')",0.055,final/corrected_config_stream_calibrated.json :: f2_caft / calibrated / pr_auc
+main_text.gen.md,"SCAL('f2_rf_perf','calibrated','pr_auc')",0.035,final/corrected_config_stream_calibrated.json :: f2_rf_perf / calibrated / pr_auc
+main_text.gen.md,"ST('f2_caft_qa','lead2','roc_auc')",0.662,final/corrected_config.json :: stream / f2_caft_qa / lead2 / roc_auc
+main_text.gen.md,"ST('f2_caft','lead2','roc_auc')",0.636,final/corrected_config.json :: stream / f2_caft / lead2 / roc_auc
+main_text.gen.md,"ST('f2_rf_perf','lead2','roc_auc')",0.657,final/corrected_config.json :: stream / f2_rf_perf / lead2 / roc_auc
+main_text.gen.md,"ST('f2_caft_qa','lead3','roc_auc')",0.579,final/corrected_config.json :: stream / f2_caft_qa / lead3 / roc_auc
+main_text.gen.md,"ST('f2_caft','lead3','roc_auc')",0.558,final/corrected_config.json :: stream / f2_caft / lead3 / roc_auc
+main_text.gen.md,"ST('f2_rf_perf','lead3','roc_auc')",0.601,final/corrected_config.json :: stream / f2_rf_perf / lead3 / roc_auc
+main_text.gen.md,"SCAL('f2_caft_qa','calibrated','brier_skill',sign=True)",+0.008,final/corrected_config_stream_calibrated.json :: f2_caft_qa / calibrated / brier_skill
+main_text.gen.md,"SCAL('f2_caft','calibrated','brier_skill',sign=True)",+0.007,final/corrected_config_stream_calibrated.json :: f2_caft / calibrated / brier_skill
+main_text.gen.md,"SCAL('f2_rf_perf','calibrated','brier_skill',sign=True)",+0.002,final/corrected_config_stream_calibrated.json :: f2_rf_perf / calibrated / brier_skill
+main_text.gen.md,"ST('f2_caft_qa','matched','raw','brier')",0.200,final/corrected_config.json :: stream / f2_caft_qa / matched / raw / brier
+main_text.gen.md,"ST('f2_caft','matched','raw','brier')",0.207,final/corrected_config.json :: stream / f2_caft / matched / raw / brier
+main_text.gen.md,"ST('f2_rf_perf','matched','raw','brier')",0.177,final/corrected_config.json :: stream / f2_rf_perf / matched / raw / brier
+main_text.gen.md,"ST('f2_caft_qa','matched','calibrated','brier')",0.163,final/corrected_config.json :: stream / f2_caft_qa / matched / calibrated / brier
+main_text.gen.md,"ST('f2_caft','matched','calibrated','brier')",0.167,final/corrected_config.json :: stream / f2_caft / matched / calibrated / brier
+main_text.gen.md,"ST('f2_rf_perf','matched','calibrated','brier')",0.163,final/corrected_config.json :: stream / f2_rf_perf / matched / calibrated / brier
+main_text.gen.md,"ST('f2_caft_qa','matched','calibrated','ece')",0.015,final/corrected_config.json :: stream / f2_caft_qa / matched / calibrated / ece
+main_text.gen.md,"ST('f2_caft','matched','calibrated','ece')",0.030,final/corrected_config.json :: stream / f2_caft / matched / calibrated / ece
+main_text.gen.md,"ST('f2_rf_perf','matched','calibrated','ece')",0.026,final/corrected_config.json :: stream / f2_rf_perf / matched / calibrated / ece
+main_text.gen.md,"ST('f2_caft_qa','lead1','calibrated','ece')",0.004,final/corrected_config.json :: stream / f2_caft_qa / lead1 / calibrated / ece
+main_text.gen.md,"ST('f2_caft','lead1','calibrated','ece')",0.004,final/corrected_config.json :: stream / f2_caft / lead1 / calibrated / ece
+main_text.gen.md,"ST('f2_rf_perf','lead1','calibrated','ece')",0.005,final/corrected_config.json :: stream / f2_rf_perf / lead1 / calibrated / ece
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','alerts','alerts_per_100_rounds'),nd=1)",1.5,final/corrected_config.json :: stream / f2_caft_qa / alerts / alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_caft','alerts','alerts_per_100_rounds'),nd=1)",1.5,final/corrected_config.json :: stream / f2_caft / alerts / alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_rf_perf','alerts','alerts_per_100_rounds'),nd=1)",3.7,final/corrected_config.json :: stream / f2_rf_perf / alerts / alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','alerts','false_alerts_per_100_rounds'),nd=1)",1.3,final/corrected_config.json :: stream / f2_caft_qa / alerts / false_alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_caft','alerts','false_alerts_per_100_rounds'),nd=1)",1.4,final/corrected_config.json :: stream / f2_caft / alerts / false_alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_rf_perf','alerts','false_alerts_per_100_rounds'),nd=1)",3.5,final/corrected_config.json :: stream / f2_rf_perf / alerts / false_alerts_per_100_rounds
+main_text.gen.md,"f3(get('E','stream','f2_caft_qa','alerts','window_sensitivity'),nd=2)+' / '+f3(get('E','stream','f2_caft_qa','alerts','window_specificity'),nd=3)",0.10 / 0.986,final/corrected_config.json :: stream / f2_caft_qa / alerts / window_sensitivity; final/corrected_config.json :: stream / f2_caft_qa / alerts / window_specificity
+main_text.gen.md,"f3(get('E','stream','f2_caft','alerts','window_sensitivity'),nd=2)+' / '+f3(get('E','stream','f2_caft','alerts','window_specificity'),nd=3)",0.10 / 0.986,final/corrected_config.json :: stream / f2_caft / alerts / window_sensitivity; final/corrected_config.json :: stream / f2_caft / alerts / window_specificity
+main_text.gen.md,"f3(get('E','stream','f2_rf_perf','alerts','window_sensitivity'),nd=2)+' / '+f3(get('E','stream','f2_rf_perf','alerts','window_specificity'),nd=3)",0.16 / 0.964,final/corrected_config.json :: stream / f2_rf_perf / alerts / window_sensitivity; final/corrected_config.json :: stream / f2_rf_perf / alerts / window_specificity
+main_text.gen.md,"f3(100*get('E','stream','f2_caft_qa','alerts','event_sensitivity'),nd=0)",13,final/corrected_config.json :: stream / f2_caft_qa / alerts / event_sensitivity
+main_text.gen.md,"f3(100*get('E','stream','f2_caft','alerts','event_sensitivity'),nd=0)",18,final/corrected_config.json :: stream / f2_caft / alerts / event_sensitivity
+main_text.gen.md,"f3(100*get('E','stream','f2_rf_perf','alerts','event_sensitivity'),nd=0)",21,final/corrected_config.json :: stream / f2_rf_perf / alerts / event_sensitivity
+main_text.gen.md,"ATT(1,'excluding_final_round','participants_attention_larger')",15,final/corrected_config_attn.json :: k=1|excluding_final_round / participants_attention_larger
+main_text.gen.md,"ATT(2,'excluding_final_round','participants_attention_larger')",15,final/corrected_config_attn.json :: k=2|excluding_final_round / participants_attention_larger
+main_text.gen.md,"ATT(3,'excluding_final_round','participants_attention_larger')",14,final/corrected_config_attn.json :: k=3|excluding_final_round / participants_attention_larger
+main_text.gen.md,"ATT(1,'all_rounds','participants_attention_larger')",14,final/corrected_config_attn.json :: k=1|all_rounds / participants_attention_larger
+main_text.gen.md,"ATT(2,'all_rounds','participants_attention_larger')",11,final/corrected_config_attn.json :: k=2|all_rounds / participants_attention_larger
+main_text.gen.md,"ATT(3,'all_rounds','participants_attention_larger')",8,final/corrected_config_attn.json :: k=3|all_rounds / participants_attention_larger
+main_text.gen.md,"ATT(1,'all_rounds','participants_larger_per_seed')",1 to 13,final/corrected_config_attn.json :: k=1|all_rounds / participants_larger_per_seed
+main_text.gen.md,"ATT(1,'all_rounds','mean_change_occlusion')",0.213,final/corrected_config_attn.json :: k=1|all_rounds / mean_change_occlusion
+main_text.gen.md,"ATT(3,'all_rounds','mean_change_occlusion')",0.217,final/corrected_config_attn.json :: k=3|all_rounds / mean_change_occlusion
+main_text.gen.md,"ATT(1,'all_rounds','median_spearman_attention_occlusion',nd=2)",0.11,final/corrected_config_attn.json :: k=1|all_rounds / median_spearman_attention_occlusion
+main_text.gen.md,"ATT(1,'excluding_final_round','mean_change_attention')",0.022,final/corrected_config_attn.json :: k=1|excluding_final_round / mean_change_attention
+main_text.gen.md,"ATT(1,'excluding_final_round','mean_change_random')",0.016,final/corrected_config_attn.json :: k=1|excluding_final_round / mean_change_random
+main_text.gen.md,"ATT(1,'excluding_final_round','mean_change_occlusion')",0.035,final/corrected_config_attn.json :: k=1|excluding_final_round / mean_change_occlusion
+main_text.gen.md,"ATT(1,'excluding_final_round','participants_attention_larger')",15,final/corrected_config_attn.json :: k=1|excluding_final_round / participants_attention_larger
+main_text.gen.md,"ATT(1,'excluding_final_round','wilcoxon_p')",<0.001,final/corrected_config_attn.json :: k=1|excluding_final_round / wilcoxon_p
+main_text.gen.md,"ATT(1,'all_rounds','mean_change_attention')",0.047,final/corrected_config_attn.json :: k=1|all_rounds / mean_change_attention
+main_text.gen.md,"ATT(1,'all_rounds','mean_change_random')",0.034,final/corrected_config_attn.json :: k=1|all_rounds / mean_change_random
+main_text.gen.md,"ATT(1,'all_rounds','mean_change_occlusion')",0.213,final/corrected_config_attn.json :: k=1|all_rounds / mean_change_occlusion
+main_text.gen.md,"ATT(1,'all_rounds','participants_attention_larger')",14,final/corrected_config_attn.json :: k=1|all_rounds / participants_attention_larger
+main_text.gen.md,"ATT(1,'all_rounds','wilcoxon_p')",<0.001,final/corrected_config_attn.json :: k=1|all_rounds / wilcoxon_p
+main_text.gen.md,"ATT(2,'excluding_final_round','mean_change_attention')",0.035,final/corrected_config_attn.json :: k=2|excluding_final_round / mean_change_attention
+main_text.gen.md,"ATT(2,'excluding_final_round','mean_change_random')",0.027,final/corrected_config_attn.json :: k=2|excluding_final_round / mean_change_random
+main_text.gen.md,"ATT(2,'excluding_final_round','mean_change_occlusion')",0.051,final/corrected_config_attn.json :: k=2|excluding_final_round / mean_change_occlusion
+main_text.gen.md,"ATT(2,'excluding_final_round','participants_attention_larger')",15,final/corrected_config_attn.json :: k=2|excluding_final_round / participants_attention_larger
+main_text.gen.md,"ATT(2,'excluding_final_round','wilcoxon_p')",<0.001,final/corrected_config_attn.json :: k=2|excluding_final_round / wilcoxon_p
+main_text.gen.md,"ATT(2,'all_rounds','mean_change_attention')",0.073,final/corrected_config_attn.json :: k=2|all_rounds / mean_change_attention
+main_text.gen.md,"ATT(2,'all_rounds','mean_change_random')",0.063,final/corrected_config_attn.json :: k=2|all_rounds / mean_change_random
+main_text.gen.md,"ATT(2,'all_rounds','mean_change_occlusion')",0.217,final/corrected_config_attn.json :: k=2|all_rounds / mean_change_occlusion
+main_text.gen.md,"ATT(2,'all_rounds','participants_attention_larger')",11,final/corrected_config_attn.json :: k=2|all_rounds / participants_attention_larger
+main_text.gen.md,"ATT(2,'all_rounds','wilcoxon_p')",0.006,final/corrected_config_attn.json :: k=2|all_rounds / wilcoxon_p
+main_text.gen.md,"ATT(3,'excluding_final_round','mean_change_attention')",0.045,final/corrected_config_attn.json :: k=3|excluding_final_round / mean_change_attention
+main_text.gen.md,"ATT(3,'excluding_final_round','mean_change_random')",0.038,final/corrected_config_attn.json :: k=3|excluding_final_round / mean_change_random
+main_text.gen.md,"ATT(3,'excluding_final_round','mean_change_occlusion')",0.064,final/corrected_config_attn.json :: k=3|excluding_final_round / mean_change_occlusion
+main_text.gen.md,"ATT(3,'excluding_final_round','participants_attention_larger')",14,final/corrected_config_attn.json :: k=3|excluding_final_round / participants_attention_larger
+main_text.gen.md,"ATT(3,'excluding_final_round','wilcoxon_p')",<0.001,final/corrected_config_attn.json :: k=3|excluding_final_round / wilcoxon_p
+main_text.gen.md,"ATT(3,'all_rounds','mean_change_attention')",0.097,final/corrected_config_attn.json :: k=3|all_rounds / mean_change_attention
+main_text.gen.md,"ATT(3,'all_rounds','mean_change_random')",0.090,final/corrected_config_attn.json :: k=3|all_rounds / mean_change_random
+main_text.gen.md,"ATT(3,'all_rounds','mean_change_occlusion')",0.217,final/corrected_config_attn.json :: k=3|all_rounds / mean_change_occlusion
+main_text.gen.md,"ATT(3,'all_rounds','participants_attention_larger')",8,final/corrected_config_attn.json :: k=3|all_rounds / participants_attention_larger
+main_text.gen.md,"ATT(3,'all_rounds','wilcoxon_p')",0.068,final/corrected_config_attn.json :: k=3|all_rounds / wilcoxon_p
+main_text.gen.md,"CFV('families','auc','caft_qa','T')",0.648,final/corrected_families.json :: families / auc / caft_qa / T
+main_text.gen.md,"CFV('families','auc','rf_perf','T')",0.565,final/corrected_families.json :: families / auc / rf_perf / T
+main_text.gen.md,"A('f2_caft_qa','clean')",0.731,final/corrected_config.json :: models / f2_caft_qa / clean / auc
+main_text.gen.md,"A('f2_rf_perf','clean')",0.726,final/corrected_config.json :: models / f2_rf_perf / clean / auc
+main_text.gen.md,A('f2_caft_qa'),0.717,final/corrected_config.json :: models / f2_caft_qa / D1 / auc
+main_text.gen.md,A('f2_caft'),0.696,final/corrected_config.json :: models / f2_caft / D1 / auc
+main_text.gen.md,Cs('f2_caft'),+0.020; 95% CI 0.008 to 0.035,final/corrected_config.json :: contrasts / caft - f2_caft / D1
+main_text.gen.md,"ST('f2_caft_qa','lead1','roc_auc')",0.725,final/corrected_config.json :: stream / f2_caft_qa / lead1 / roc_auc
