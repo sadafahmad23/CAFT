@@ -1,0 +1,11 @@
+{
+ "model": "logistic regression on end_round",
+ "roc_auc": 0.5466407151095732,
+ "roc_auc_ci": [
+  0.5323742140627953,
+  0.5586464508892807
+ ],
+ "controls_after_case": 120,
+ "controls_before_case": 84,
+ "mean_signed_offset_rounds": 5.387254901960785
+}

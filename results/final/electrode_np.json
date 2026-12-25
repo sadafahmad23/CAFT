@@ -1,0 +1,179 @@
+{
+ "caft_qa | clean": [
+  0.7162,
+  0.646,
+  0.7924
+ ],
+ "caft | clean": [
+  0.6992,
+  0.641,
+  0.7613
+ ],
+ "rf_perf | clean": [
+  0.7265,
+  0.6566,
+  0.7973
+ ],
+ "hcaft_np | clean": [
+  0.7073,
+  0.6343,
+  0.7885
+ ],
+ "hcaft_np_std | clean": [
+  0.7029,
+  0.6395,
+  0.7723
+ ],
+ "hcaft_np - caft_qa | clean": [
+  -0.0089,
+  -0.0306,
+  0.0163,
+  0.523
+ ],
+ "hcaft_np - hcaft_np_std | clean": [
+  0.0045,
+  -0.0139,
+  0.0336,
+  0.702
+ ],
+ "hcaft_np - rf_perf | clean": [
+  -0.0192,
+  -0.0676,
+  0.0377,
+  0.514
+ ],
+ "hcaft_np_std - caft | clean": [
+  0.0037,
+  -0.0109,
+  0.0257,
+  0.597
+ ],
+ "caft_qa | real": [
+  0.709,
+  0.64,
+  0.7875
+ ],
+ "caft | real": [
+  0.6837,
+  0.6312,
+  0.7455
+ ],
+ "rf_perf | real": [
+  0.7265,
+  0.6566,
+  0.7973
+ ],
+ "hcaft_np | real": [
+  0.7037,
+  0.6307,
+  0.7887
+ ],
+ "hcaft_np_std | real": [
+  0.695,
+  0.6314,
+  0.7675
+ ],
+ "hcaft_np - caft_qa | real": [
+  -0.0054,
+  -0.0214,
+  0.0124,
+  0.604
+ ],
+ "hcaft_np - hcaft_np_std | real": [
+  0.0086,
+  -0.0068,
+  0.034,
+  0.335
+ ],
+ "hcaft_np - rf_perf | real": [
+  -0.0228,
+  -0.0708,
+  0.0397,
+  0.422
+ ],
+ "hcaft_np_std - caft | real": [
+  0.0113,
+  -0.0041,
+  0.0329,
+  0.168
+ ],
+ "caft_qa | noise": [
+  0.7011,
+  0.6334,
+  0.7763
+ ],
+ "caft | noise": [
+  0.6781,
+  0.6227,
+  0.7388
+ ],
+ "rf_perf | noise": [
+  0.7265,
+  0.6566,
+  0.7973
+ ],
+ "hcaft_np | noise": [
+  0.6981,
+  0.6279,
+  0.7802
+ ],
+ "hcaft_np_std | noise": [
+  0.6883,
+  0.6283,
+  0.7567
+ ],
+ "hcaft_np - caft_qa | noise": [
+  -0.003,
+  -0.0173,
+  0.0136,
+  0.813
+ ],
+ "hcaft_np - hcaft_np_std | noise": [
+  0.0098,
+  -0.0053,
+  0.0339,
+  0.228
+ ],
+ "hcaft_np - rf_perf | noise": [
+  -0.0284,
+  -0.0741,
+  0.0302,
+  0.307
+ ],
+ "hcaft_np_std - caft | noise": [
+  0.0102,
+  -0.0036,
+  0.0315,
+  0.155
+ ],
+ "H-E": {
+  "participants": 15,
+  "negative": 2,
+  "median_rho": 0.082,
+  "sign_p": 0.00738525390625,
+  "per_participant": [
+   0.006,
+   0.002,
+   0.082,
+   0.092,
+   0.058,
+   0.468,
+   0.081,
+   -0.066,
+   0.193,
+   0.105,
+   -0.033,
+   0.087,
+   0.086,
+   0.052,
+   0.096
+  ],
+  "descriptive: weight of the worst-contact electrode in the 10% of rounds with the largest contact spread": 0.2801,
+  "uniform weight": 0.25,
+  "alpha range (1st-99th percentile)": [
+   0.131,
+   0.428
+  ]
+ },
+ "decision": "CAFT stays the proposed model; electrode-level gate reported as a tested extension"
+}

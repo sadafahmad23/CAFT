@@ -1,0 +1,32 @@
+{
+ "k=1": {
+  "change_attention": 0.034659001215238606,
+  "change_occlusion": 0.19602940276707034,
+  "change_random": 0.03237549935639591,
+  "attention_share_of_occlusion": 0.1768051155898371,
+  "participants_attention_above_random": 10,
+  "wilcoxon_attention_vs_random_p": 0.08441162109375,
+  "participants_occlusion_above_attention": 15,
+  "median_spearman_attention_occlusion": 0.08095238095238096
+ },
+ "k=2": {
+  "change_attention": 0.061189885427651663,
+  "change_occlusion": 0.1987874080854406,
+  "change_random": 0.056266366477814744,
+  "attention_share_of_occlusion": 0.3078157012910582,
+  "participants_attention_above_random": 9,
+  "wilcoxon_attention_vs_random_p": 0.0318603515625,
+  "participants_occlusion_above_attention": 15,
+  "median_spearman_attention_occlusion": 0.08095238095238096
+ },
+ "k=3": {
+  "change_attention": 0.08363528052398185,
+  "change_occlusion": 0.20015316075199988,
+  "change_random": 0.0793955493036857,
+  "attention_share_of_occlusion": 0.4178564066125855,
+  "participants_attention_above_random": 9,
+  "wilcoxon_attention_vs_random_p": 0.138427734375,
+  "participants_occlusion_above_attention": 15,
+  "median_spearman_attention_occlusion": 0.08095238095238096
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "HP": {
+  "d_model": 64,
+  "n_heads": 4,
+  "n_layers": 2,
+  "dropout": 0.1,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "batch": 32,
+  "max_epochs": 60,
+  "patience": 15,
+  "n_val": 3
+ },
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "L": 1,
+ "groups": {
+  "eeg": [
+   "eeg_a_mean",
+   "eeg_a_std",
+   "eeg_b_mean",
+   "eeg_b_std",
+   "eeg_d_mean",
+   "eeg_d_std",
+   "eeg_g_mean",
+   "eeg_g_std",
+   "eeg_t_mean",
+   "eeg_t_std",
+   "eeg_h_mean",
+   "eeg_h_std",
+   "eeg_c_mean",
+   "eeg_c_std",
+   "eeg_Aa_mean",
+   "eeg_Aa_std",
+   "eeg_Ab_mean",
+   "eeg_Ab_std",
+   "eeg_Ad_mean",
+   "eeg_Ad_std",
+   "eeg_Ag_mean",
+   "eeg_Ag_std",
+   "eeg_At_mean",
+   "eeg_At_std",
+   "eeg_as_mean",
+   "eeg_as_std",
+   "eeg_bs_mean",
+   "eeg_bs_std",
+   "eeg_ds_mean",
+   "eeg_ds_std",
+   "eeg_gs_mean",
+   "eeg_gs_std",
+   "eeg_ts_mean",
+   "eeg_ts_std",
+   "eeg_raw_mean",
+   "eeg_raw_std"
+  ],
+  "perf": [
+   "perf_Question",
+   "perf_Level",
+   "perf_Score",
+   "perf_Response",
+   "perf_Persistence",
+   "perf_Time",
+   "perf_Correct",
+   "perf_NON-PER Errors",
+   "perf_PER Errors"
+  ],
+  "facial": [
+   "facial_disp_mean",
+   "facial_disp_std",
+   "facial_n_frames"
+  ]
+ },
+ "modalities": [
+  "eeg",
+  "perf",
+  "facial"
+ ]
+}

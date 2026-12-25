@@ -1,0 +1,128 @@
+{
+ "caft_qa|k=1|all_rounds": {
+  "n_seeds": 10,
+  "n_participants": 15,
+  "mean_change_attention": 0.034659001215238544,
+  "mean_change_random": 0.030802377220828927,
+  "participants_attention_larger": 11,
+  "wilcoxon_p": 0.0318603515625,
+  "signflip_p": 0.033233642578125,
+  "participants_larger_per_seed": [
+   6,
+   7,
+   8,
+   11,
+   5,
+   12,
+   4,
+   8,
+   7,
+   1
+  ]
+ },
+ "caft_qa|k=1|excluding_final_round": {
+  "n_seeds": 10,
+  "n_participants": 15,
+  "mean_change_attention": 0.017564233410504577,
+  "mean_change_random": 0.013692510781508418,
+  "participants_attention_larger": 14,
+  "wilcoxon_p": 0.00030517578125,
+  "signflip_p": 0.00018310546875,
+  "participants_larger_per_seed": [
+   12,
+   12,
+   13,
+   12,
+   13,
+   12,
+   11,
+   9,
+   12,
+   9
+  ]
+ },
+ "caft_qa|k=2|all_rounds": {
+  "n_seeds": 10,
+  "n_participants": 15,
+  "mean_change_attention": 0.06118988542765159,
+  "mean_change_random": 0.05678551609393396,
+  "participants_attention_larger": 9,
+  "wilcoxon_p": 0.04730224609375,
+  "signflip_p": 0.058990478515625,
+  "participants_larger_per_seed": [
+   6,
+   8,
+   9,
+   14,
+   4,
+   9,
+   5,
+   11,
+   5,
+   2
+  ]
+ },
+ "caft_qa|k=2|excluding_final_round": {
+  "n_seeds": 10,
+  "n_participants": 15,
+  "mean_change_attention": 0.02741191461935634,
+  "mean_change_random": 0.022771110111555044,
+  "participants_attention_larger": 15,
+  "wilcoxon_p": 3.0517578125e-05,
+  "signflip_p": 3.0517578125e-05,
+  "participants_larger_per_seed": [
+   10,
+   8,
+   12,
+   12,
+   13,
+   13,
+   13,
+   9,
+   11,
+   11
+  ]
+ },
+ "caft_qa|k=3|all_rounds": {
+  "n_seeds": 10,
+  "n_participants": 15,
+  "mean_change_attention": 0.08363528052398181,
+  "mean_change_random": 0.08060421646011676,
+  "participants_attention_larger": 10,
+  "wilcoxon_p": 0.114654541015625,
+  "signflip_p": 0.206634521484375,
+  "participants_larger_per_seed": [
+   7,
+   9,
+   8,
+   14,
+   4,
+   9,
+   6,
+   12,
+   8,
+   2
+  ]
+ },
+ "caft_qa|k=3|excluding_final_round": {
+  "n_seeds": 10,
+  "n_participants": 15,
+  "mean_change_attention": 0.036088635536979025,
+  "mean_change_random": 0.03162177228283667,
+  "participants_attention_larger": 13,
+  "wilcoxon_p": 0.001312255859375,
+  "signflip_p": 0.001495361328125,
+  "participants_larger_per_seed": [
+   9,
+   7,
+   13,
+   13,
+   14,
+   12,
+   12,
+   11,
+   9,
+   8
+  ]
+ }
+}

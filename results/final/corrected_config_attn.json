@@ -1,0 +1,128 @@
+{
+ "k=1|all_rounds": {
+  "participants_attention_larger": 14,
+  "wilcoxon_p": 0.000213623046875,
+  "signflip_p": 0.000274658203125,
+  "mean_change_attention": 0.046562757023468675,
+  "mean_change_random": 0.03447768748518683,
+  "mean_change_occlusion": 0.21293993566435396,
+  "median_spearman_attention_occlusion": 0.10666666666666666,
+  "participants_larger_per_seed": [
+   7,
+   7,
+   9,
+   12,
+   3,
+   13,
+   1,
+   12,
+   4,
+   5
+  ]
+ },
+ "k=1|excluding_final_round": {
+  "participants_attention_larger": 15,
+  "wilcoxon_p": 3.0517578125e-05,
+  "signflip_p": 3.0517578125e-05,
+  "mean_change_attention": 0.02217541602180247,
+  "mean_change_random": 0.01570015433197334,
+  "mean_change_occlusion": 0.03478772140525962,
+  "median_spearman_attention_occlusion": 0.10666666666666666,
+  "participants_larger_per_seed": [
+   12,
+   9,
+   13,
+   13,
+   9,
+   12,
+   7,
+   13,
+   14,
+   12
+  ]
+ },
+ "k=2|all_rounds": {
+  "participants_attention_larger": 11,
+  "wilcoxon_p": 0.0062255859375,
+  "signflip_p": 0.00360107421875,
+  "mean_change_attention": 0.07311056300438912,
+  "mean_change_random": 0.06333734004387849,
+  "mean_change_occlusion": 0.21696935944213958,
+  "median_spearman_attention_occlusion": 0.10666666666666666,
+  "participants_larger_per_seed": [
+   8,
+   6,
+   9,
+   13,
+   3,
+   13,
+   0,
+   10,
+   4,
+   6
+  ]
+ },
+ "k=2|excluding_final_round": {
+  "participants_attention_larger": 15,
+  "wilcoxon_p": 3.0517578125e-05,
+  "signflip_p": 3.0517578125e-05,
+  "mean_change_attention": 0.03497803750954387,
+  "mean_change_random": 0.02688896843387335,
+  "mean_change_occlusion": 0.05098307373422661,
+  "median_spearman_attention_occlusion": 0.10666666666666666,
+  "participants_larger_per_seed": [
+   11,
+   10,
+   11,
+   12,
+   11,
+   10,
+   7,
+   13,
+   13,
+   13
+  ]
+ },
+ "k=3|all_rounds": {
+  "participants_attention_larger": 8,
+  "wilcoxon_p": 0.06768798828125,
+  "signflip_p": 0.03753662109375,
+  "mean_change_attention": 0.0968789262043393,
+  "mean_change_random": 0.09017619864984884,
+  "mean_change_occlusion": 0.2170164480586125,
+  "median_spearman_attention_occlusion": 0.10666666666666666,
+  "participants_larger_per_seed": [
+   4,
+   8,
+   10,
+   14,
+   3,
+   13,
+   0,
+   12,
+   6,
+   6
+  ]
+ },
+ "k=3|excluding_final_round": {
+  "participants_attention_larger": 14,
+  "wilcoxon_p": 6.103515625e-05,
+  "signflip_p": 6.103515625e-05,
+  "mean_change_attention": 0.04488723405924463,
+  "mean_change_random": 0.03768011067606204,
+  "mean_change_occlusion": 0.06395682469268588,
+  "median_spearman_attention_occlusion": 0.10666666666666666,
+  "participants_larger_per_seed": [
+   12,
+   9,
+   10,
+   11,
+   11,
+   11,
+   8,
+   13,
+   13,
+   11
+  ]
+ }
+}

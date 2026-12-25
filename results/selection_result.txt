@@ -1,0 +1,2 @@
+std_gated: mean validation ROC-AUC = 0.7121 over 45 fold-seed runs
+std_gatedme: mean validation ROC-AUC = 0.6967 over 45 fold-seed runs

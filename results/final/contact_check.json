@@ -1,0 +1,10 @@
+{
+ "n_sessions_with_varying_contact": 55,
+ "median_rho": 0.33170677331758786,
+ "n_positive": 54,
+ "wilcoxon_p": 1.170547504057613e-10,
+ "rounds_good_contact": 3574,
+ "rounds_poor_contact": 383,
+ "median_raw_sd_good": 23.77330946384771,
+ "median_raw_sd_poor": 149.1513072415614
+}
